@@ -1,2 +1,1 @@
-* [API Documentation](#api-documentation) - Api documentation for Field Level Media 
-* [Sample Code](#sample-code) - sample code projects
+To view a topic, click on one of them in the sidebar menu
