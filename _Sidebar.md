@@ -1,4 +1,4 @@
 # V1 API Docs
-* [Token Controller][tokencontroller]
+* [Authentication ][authentication]
 
-[tokencontroller]: https://github.com/FlmDeveloper/Api/wiki/Token
+[authentication]: https://github.com/FlmDeveloper/Api/wiki/Authentication
