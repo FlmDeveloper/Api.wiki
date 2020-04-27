@@ -67,3 +67,7 @@ HTTPS 200 OK
     }
 ]
 ```
+
+### Remarks
+
+Each League is assigned to a sport id which identifies the Sport it belongs to.  The client should download these once and store them as a key index for the Sport resource
