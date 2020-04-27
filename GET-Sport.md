@@ -1,5 +1,5 @@
-### GET sport
 Returns a collection of sport key data along with associated League information
+When a sport id is omitted, the complete list of sports and leagues that are configured for the client are returned.
 
 ### Resource URL
 `https://api.fieldlevelmedia.com/v1/sport/{id}`
