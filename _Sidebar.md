@@ -8,7 +8,7 @@
 
 [authentication]: https://github.com/FlmDeveloper/Api/wiki/Authentication
 [sport]: https://github.com/FlmDeveloper/Api/wiki/GET-Sport
-[league]: https://github.com/FlmDeveloper/Api/wiki/League
-[Story]: https://github.com/FlmDeveloper/Api/wiki/Story
-[story-type]: https://github.com/FlmDeveloper/Api/wiki/StoryType
-[game]: https://github.com/FlmDeveloper/Api/wiki/Game
+[league]: https://github.com/FlmDeveloper/Api/wiki/GET-League
+[Story]: https://github.com/FlmDeveloper/Api/wiki/GET-Story
+[story-type]: https://github.com/FlmDeveloper/Api/wiki/GET-StoryType
+[game]: https://github.com/FlmDeveloper/Api/wiki/GET-Game
