@@ -219,3 +219,9 @@ HTTPS 200 OK
     }
 ]
 ```
+
+### Remarks
+
+Each story is assigned a league id which identifies the league it belongs to.  In addition, some stories will contain references to teams within that league.
+
+The client should download these once a day or when an unknown key is encountered and store them as a key index for the Story resource.
