@@ -68,6 +68,21 @@ HTTPS 200 OK
 ]
 ```
 
+### Field Definitions
+### Sport
+| Field | Definition |
+| :--- |:--- |
+| sportId | Uniquely identifies a sport in the FLM system |
+| name | The name of the sport |
+| leagues| The leagues associated with this sport |
+
+### League
+| Field | Definition |
+| :--- |:--- |
+| leagueId | Uniquely identifies a league in the FLM system |
+| name | The name of the league |
+| shortName | The league abbreviation |
+
 ### Remarks
 
 Each League is assigned to a sport id which identifies the Sport it belongs to.  The client should download these once and store them as a key index for the Sport resource
