@@ -113,6 +113,13 @@ HTTPS 200 OK
 ]
 ```
 
+### Field Definitions
+### Story Type
+| Field | Definition |
+| :--- |:--- |
+| storyTypeId | Uniquely identifies a story type in the FLM system |
+| name | The name of the story type|
+
 ### Remarks
 
 Each story is assigned a type which identifies the group it belongs to.  The client should download these once and store them as a key index for the Story resource
