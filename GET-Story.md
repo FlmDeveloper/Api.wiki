@@ -98,6 +98,25 @@ HTTPS 200 OK
     
 ]
 ```
+### Field Definitions
+| Field | Definition |
+| :--- |:--- |
+| storyId | Uniquely identifies a story in the FLM system |
+| league | The league associated with this story |
+| storyType | Indicates the broad type of the story |
+| importance | Indicate the importance of the news story | 
+| contextKeywords | Brief list of teams, people and subject matter key to the story |
+| byline | Name and affiliation of the story's writer |
+| storyText| Content of the story | 
+| lastExportedDate | The last time this story was published by FLM |
+| dateline | Location where the story was written |
+| slug | Identifying words added to Sport, League and Team(s) to give clients a quick glance at the story's subject |
+| headline | Brief synopsis of the story |
+| homeTeam | When story is about a sports event (Previews, Recaps), home team will contain the associated home team |
+| awayTeam | When story is about a sports event (Previews, Recaps), hway team will contain the associated awayteam |
+| editorNote | Non-publishable explanation to clients about story content (usually detailing updates) |
+| isTopStory | The use of this indicator means the story ranks among the day's major news items | 
+| hashTags | Hashtags associated with the story |                                       
 
 ### Remarks
 
