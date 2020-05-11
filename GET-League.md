@@ -219,6 +219,22 @@ HTTPS 200 OK
     }
 ]
 ```
+### Field Definitions
+### League
+| Field | Definition |
+| :--- |:--- |
+| leagueId | Uniquely identifies a league in the FLM system |
+| name | The name of the league |
+| shortName | The league abbreviation |
+| teams| The teams associated with this league |
+
+### Team
+| Field | Definition |
+| :--- |:--- |
+| teamId| Uniquely identifies a team in the FLM system |
+| name | The name of the team|
+| shortName | The team abbreviation |
+
 
 ### Remarks
 
