@@ -32,6 +32,7 @@ Returns a collection of stories along with associated key data for League, Team,
 | 429 | Too many requests | Client is rate limited |
 | 503 | Service Unavailable | Back end resources are not available.  Try your request again later. | 
 
+
 ### Example Request
 ```C#
 var client = new RestClient("https://api.fieldlevelmedia.com/v1/story/1");
@@ -178,4 +179,10 @@ HTTPS 200 OK
 
 ### Remarks
 
-The client should download this once every couple of minutes as stories are continually being produced.
+* The client should download this once every couple of minutes as stories are continually being produced.
+* The following fields are configurable for each individual client so you may or may not receive them:
+    images[]
+    game
+
+If you don't receive, and would like to please reach out to us.
+ 
