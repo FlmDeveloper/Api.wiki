@@ -181,7 +181,7 @@ HTTPS 200 OK
 
 * The client should download this once every couple of minutes as stories are continually being produced.
 * The following fields are configurable for each individual client so you may or may not receive them:
-    **images[]**
+    **images[]**,
     **game**
 
 If you don't receive, and would like to please reach out to us.
