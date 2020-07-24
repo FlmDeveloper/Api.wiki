@@ -48,54 +48,110 @@ HTTPS 200 OK
 
 ```json
 [
-    {
-        "storyId": 65906,
-        "league": {
-            "leagueId": "1",
-            "name": "Major League Baseball",
-            "shortName": "MLB"
-        },
-        "storyTypeId": 418,
-        "storyType": "Recap",
-        "importance": "News",
-        "contextKeywords": "MLB The Show, Players Tournament, Soto",
-        "byline": "Field Level Media",
-        "storyText": "Washington Nationals outfielder Juan Soto won all three of his MLB The Show Players Tournament games Wednesday to climb back into contention for a playoff berth.\r\n\r\nSoto (9-9) defeated Cincinnati Reds left-hander Amir Garrett 6-4, blanked Miami Marlins right-hander Ryne Stanek 2-0 and edged Pittsburgh Pirates shortstop Cole Tucker 2-1. The results moved Soto from 21st place to a tie for 14th, with the top eight qualifying for the playoffs.\r\n\r\nNew York Mets utility man Jeff McNeil went 3-1 on Wednesday to improve to 14-4, tied for second place with Tampa Bay Rays left-hander Blake Snell (13-3). McNeil and Snell are both two games behind Texas Rangers slugger Joey Gallo (17-3).\r\n\r\nMilwaukee Brewers left-hander Josh Hader, Baltimore Orioles outfielder Dwight Smith Jr. and San Diego Padres shortstop Fernando Tatis Jr. each went 2-1 on Wednesday. Garrett and Kansas City Royals outfielder Brett Phillips both went 2-2, and Los Angeles Angels right-hander Ty Buttrey split his two games.\r\n\r\nTucker and Cleveland Indians first baseman Carlos Santana produced 1-2 records. Stanek, Houston Astros right-hander Lance McCullers Jr. and Philadelphia Phillies first baseman Rhys Hoskins each went 1-3.\r\n\r\nThe online tournament utilizing the \"MLB The Show 20\" game features one player from each of the 30 major league teams. The charity event is helping fill some time for players and fans with the baseball season shut down indefinitely due to the coronavirus pandemic.\r\n\r\nAll players will square off once in a 29-game round robin over three weeks. Each regular-season game lasts three innings, and there are extra innings when needed.\r\n\r\nThe eight-player postseason will culminate in a May 2 World Series. The playoffs will utilize a best-of-three format until the World Series, which will be best-of-five.\r\n\r\nSony Interactive Entertainment and Major League Baseball, in cooperation with the players association, will donate $5,000 on behalf of each player to a Boys and Girls Club in his community. A total of $175,000 will be donated, including the World Series prize of $25,000.\r\n\r\nMLB The Show Players League standings, through Wednesday:\r\n1. Texas Rangers' Joey Gallo, 17-3\r\nT2. Tampa Bay Rays' Blake Snell, 13-3\r\nT2. New York Mets' Jeff McNeil, 14-4\r\n4. Los Angeles Dodgers' Gavin Lux, 14-5\r\n5. Chicago White Sox's Lucas Giolito, 13-5\r\n6. San Diego Padres' Fernando Tatis Jr., 13-6\r\nT7. Toronto Blue Jays' Bo Bichette, 9-3\r\nT7. Baltimore Orioles' Dwight Smith Jr., 14-8\r\n9. Minnesota Twins' Trevor May, 11-6\r\nT10. Cincinnati Reds' Amir Garrett, 12-8\r\nT10. New York Yankees' Tommy Kahnle, 11-7\r\n12. Oakland Athletics' Jesus Luzardo, 9-6\r\n13. Milwaukee Brewers' Josh Hader, 10-9\r\nT14. Atlanta Braves' Luke Jackson, 10-10\r\nT14. Washington Nationals' Juan Soto, 9-9\r\nT14. Arizona Diamondbacks' Jon Duplantier, 8-8\r\nT14. St. Louis Cardinals' Matt Carpenter, 8-8\r\nT14. Chicago Cubs' Ian Happ, 8-8\r\n19. Kansas City Royals' Brett Phillips, 9-11\r\nT20. Philadelphia Phillies' Rhys Hoskins, 10-13\r\nT20. San Francisco Giants' Hunter Pence, 8-11\r\nT20. Houston Astros' Lance McCullers Jr., 8-11\r\n23. Detroit Tigers' Niko Goodrum, 6-13\r\nT24. Seattle Mariners' Carl Edwards Jr., 3-11\r\nT24. Miami Marlins' Ryne Stanek, 6-14\r\nT24. Colorado Rockies' David Dahl, 5-13\r\n27. Los Angeles Angels' Ty Buttrey, 4-14\r\nT28. Pittsburgh Pirates' Cole Tucker, 4-15\r\nT28. Cleveland Indians' Carlos Santana, 3-14\r\n30. Boston Red Sox's Eduardo Rodriguez, 2-15\r\n\r\n--Field Level Media",
-        "lastExportedDate": "2020-04-23T04:49:43.543",
-        "dateline": "",
-        "slug": "BASEBALL-MLB-MLB-THE-SHOW",
-        "headline": "Soto sweeps three games in MLB The Show",
-        "editorNote": "",
-        "isTopStory": false,
-        "hashTags": ""
+  {
+    "storyId": 18536,
+    "league": {
+      "leagueId": "1",
+      "name": "Major League Baseball",
+      "shortName": "MLB"
     },
-    {
-        "storyId": 65920,
-        "league": {
-            "leagueId": "1",
-            "name": "Major League Baseball",
-            "shortName": "MLB"
-        },
-        "storyTypeId": 415,
-        "storyType": "News",
-        "importance": "News",
-        "contextKeywords": "Vin Scully, Dodgers, hospital",
-        "byline": "Field Level Media",
-        "storyText": "Legendary baseball broadcaster Vin Scully was hospitalized after falling at his home and is \"resting comfortably,\" the Los Angeles Dodgers said Thursday.\r\n\r\n\"I won't be doing anymore headfirst sliding, I never liked it,\" Scully said in a team statement posted on Twitter.\r\n\r\nScully, 92, began announcing Dodgers games in Brooklyn 70 years ago this week -- April 18, 1950 -- with Red Barber as his partner. Scully retired in 2016.\r\n\r\nHe was honored by the National Baseball Hall of Fame and Museum in 1982 with the Ford C. Frick Award and received the Presidential Medal of Freedom in 2016. \r\n\r\n--Field Level Media",
-        "lastExportedDate": "2020-04-23T17:46:41.653",
-        "dateline": "",
-        "slug": "BASEBALL-MLB-LAD-SCULLY",
-        "headline": "Broadcaster Scully 'resting comfortably' after fall",
-        "homeTeam": {
-            "teamId": "80",
-            "name": "Los Angeles",
-            "nickName": "Dodgers",
-            "shortName": "LAD"
-        },
-        "editorNote": "adds team tag",
-        "isTopStory": false,
-        "hashTags": ""
-    
+    "storyTypeId": 418,
+    "storyType": "Recap",
+    "importance": "News",
+    "contextKeywords": "Braves, Cardinals",
+    "byline": "Field Level Media",
+    "storyText": "First baseman Freddie Freeman had three hits, one of them his 23rd homer, to help the Atlanta Braves snap a four-game losing streak and beat the St. Louis Cardinals 7-3 at SunTrust Park.\r\n\r\nThe win trimmed Atlanta's magic number for clinching the National League East to six. The loss ended a three-game winning streak for the Cardinals.\r\n\r\nFreeman broke open the scoreless tie with a two-run homer to left-center in the fourth inning. He added an RBI single in Atlanta's three-run fifth inning.\r\n\r\nFreeman was 3-for-3 with a walk, scored a run and drove in three. Freeman has hit safely in four straight and is 9-for-17 with two homers during that span.\r\n\r\nThe winning pitcher was rookie Touki Toussaint (2-1), who was making his fourth career start. The right-hander worked 5 2/3 innings and allowed two runs on five hits and three walks. Toussaint struck out a career-high eight.  \r\n\r\nAtlanta made it exciting when closer A.J. Minter loaded the bases with one out in the ninth. He got out of the mess by striking out Jose Martinez and retiring Paul DeJong on a foul infield popup to end the game.\r\n\r\nThe performance was quite a turnaround for Toussaint, who was tagged for three runs in one inning of relief in his last appearance on Sept. 15. In his four starts, Toussaint has a 3.27 ERA and is under consideration to be included on the postseason roster.\r\n\r\nThe losing pitcher was Jack Flaherty (8-8). The rookie pitched 4 2/3 innings and allowed five runs on five hits and two walks. He struck out six.\r\n\r\nFlaherty lost his second straight decision and hasn't won since Aug. 28 against the Pirates. The five runs was the most he'd allowed since giving up six to Miami on May 6.\r\n\r\nSt. Louis cut Atlanta's lead to 2-1 in the fifth when Harrison Bader hit a solo homer, his 12th.\r\n\r\nThe Braves (84-68) then scored three times in the fifth. One run came home on a wild pitch, Freeman drove in the second and Ender Inciarte stole home.\r\n\r\nSt. Louis (84-69) scored a run in the sixth on Yadier Molina's single, but Atlanta got it back in the seventh when Inciarte scored on throwing error by second baseman Kolten Wong.\r\n\r\nThe Cardinals made it 6-3 in the eighth inning when Jedd Gyorko drove home a run with a sacrifice fly, but the Braves answered with a solo homer from Tyler Flowers, his eighth.\r\n\r\n--Field Level Media",
+    "lastExportedDate": "2020-07-22T19:45:51.483",
+    "dateline": "",
+    "slug": "BASEBALL-MLB-STL-ATL",
+    "headline": "Freeman's 3 hits, 3 RBIs drive Braves over Cardinals, 7-3",
+    "homeTeam": {
+      "teamId": "68",
+      "name": "Atlanta",
+      "nickName": "Braves",
+      "shortName": "ATL"
+    },
+    "awayTeam": {
+      "teamId": "92",
+      "name": "St. Louis",
+      "nickName": "Cardinals",
+      "shortName": "STL"
+    },
+    "game": {
+      "gameId": "8467",
+      "homeTeamId": "68",
+      "awayTeamId": "92",
+      "startDate": "2018-09-19T12:10:00-04:00",
+      "competitionType": "Regular Season",
+      "status": "scheduled"
+    },
+    "editorNote": "",
+    "images": [
+      {
+        "id": 12004,
+        "headline": "MLB: St. Louis Cardinals at Atlanta Braves",
+        "caption": "Sep 19, 2018; Atlanta, GA, USA; Atlanta Braves shortstop Dansby Swanson (7) throws to first base on a double play attempt as St. Louis Cardinals center fielder Harrison Bader (48) is forced out at second base in the third inning at SunTrust Park. ",
+        "credit": "Jason Getz-USA TODAY Sports",
+        "previewUrl": "https://www.gannett-cdn.com/usatsimg/image/thumb/1100-733nw/11279613.jpg",
+        "thumbUrl": "https://www.gannett-cdn.com/usatsimg/image/thumb/180-180/11279613.jpg",
+        "fullUrl": "http://www.usatodaysportsimages.com/api/download/?imageID=11279613"
+      }
+    ],
+    "isTopStory": false,
+    "hashTags": ""
+  },
+  {
+    "storyId": 18537,
+    "league": {
+      "leagueId": "1",
+      "name": "Major League Baseball",
+      "shortName": "MLB"
+    },
+    "storyTypeId": 418,
+    "storyType": "Recap",
+    "importance": "News",
+    "contextKeywords": "Tigers, Twins",
+    "byline": "Field Level Media",
+    "storyText": "Willians Astudillo had three RBIs, Stephen Gonsalves pitched six strong relief innings and the visiting Minnesota Twins completed a three-game sweep with an 8-2 victory over the Detroit Tigers Wednesday afternoon.\r\n\r\nGonsalves (1-2) allowed one hit, one walk and struck out four to earn his first career major-league win.\r\n\r\nRobbie Grossman and Ehire Adrianza each had three hits and Tyler Austin added two hits and two RBIs for the Twins, who have won four in a row.\r\n\r\nThe Twins (71-81) have a 10-6 lead in the season series with the Tigers (61-91).\r\n\r\nGabriel Moya opened for the Twins, hitting a batter and allowing a single in the first inning before a double play ended the frame. He was replaced by Gonsalves in the second.\r\n\r\nDetroit's Spencer Turnbull (0-1) allowed six runs, six hits and one walk in four innings in his first career major-league start and second appearance.\r\n\r\nThe Twins scored four runs in the second.  Grossman led off with a single, Max Kepler walked, and Austin and Adrianza hit RBI singles. After a balk, groundouts by Astudillo and Gregorio Petit scored two more runs.\r\n\r\nMinnesota increased the lead to 6-0 in the fourth. Austin singled with one out and scored on a throwing error charged to right fielder Mikie Mahtook on Adrianza's double. Astudillo hit an RBI double.\r\n\r\nBuck Farmer replaced Turnbull and pitched around a fifth-inning infield single.\r\n\r\nDetroit's Matt Hall pitched a perfect sixth and overcame a two-out walk in the top of the seventh before allowing two runs in the eighth. Grossman had an infield single, took second on a groundout, moved to third on a wild pitch and scored on Austin's sacrifice fly. Adrianza doubled and scored on Astudillo's single.\r\n\r\nGonsalves, who walked JaCoby Jones with two out in the third, retired eight straight batters before Jones singled with one out in the bottom of the sixth. The inning ended with a double play.\r\n\r\nAddison Reed replaced Gonsalves and pitched a perfect eighth.\r\n\r\nDetroit's Blaine Hardy, who got the final out of the top of the eighth, pitched around a ninth-inning leadoff double.\r\n\r\nMinnesota's Alan Busenitz allowed a single, a walk, and then an RBI double to Nicholas Castellanos and a sacrifice fly to Mahtook in the bottom of the ninth inning.\r\n\r\n--Field Level Media",
+    "lastExportedDate": "2020-07-22T19:45:51.483",
+    "dateline": "",
+    "slug": "BASEBALL-MLB-MIN-DET",
+    "headline": "Twins sweep Tigers with 8-2 win",
+    "homeTeam": {
+      "teamId": "76",
+      "name": "Detroit",
+      "nickName": "Tigers",
+      "shortName": "DET"
+    },
+    "awayTeam": {
+      "teamId": "83",
+      "name": "Minnesota",
+      "nickName": "Twins",
+      "shortName": "MIN"
+    },
+    "game": {
+      "gameId": "6498",
+      "homeTeamId": "76",
+      "awayTeamId": "83",
+      "startDate": "2018-09-19T13:10:00-04:00",
+      "competitionType": "Regular Season",
+      "status": "scheduled"
+    },
+    "editorNote": "",
+    "images": [
+      {
+        "id": 12006,
+        "headline": "MLB: Minnesota Twins at Detroit Tigers",
+        "caption": "Sep 19, 2018; Detroit, MI, USA; Minnesota Twins right fielder Max Kepler (26) receives congratulations from second baseman Gregorio Petit (40) after scoring in the second inning against the Detroit Tigers at Comerica Park. ",
+        "credit": "Rick Osentoski-USA TODAY Sports",
+        "previewUrl": "https://www.gannett-cdn.com/usatsimg/image/thumb/1100-733nw/11280164.jpg",
+        "thumbUrl": "https://www.gannett-cdn.com/usatsimg/image/thumb/180-180/11280164.jpg",
+        "fullUrl": "http://www.usatodaysportsimages.com/api/download/?imageID=11280164"
+      }
+    ],
+    "isTopStory": false,
+    "hashTags": ""
+  }
 ]
 ```
 ### Field Definitions
@@ -113,8 +169,10 @@ HTTPS 200 OK
 | slug | Identifying words added to Sport, League and Team(s) to give clients a quick glance at the story's subject |
 | headline | Brief synopsis of the story |
 | homeTeam | When story is about a sports event (Previews, Recaps), home team will contain the associated home team |
-| awayTeam | When story is about a sports event (Previews, Recaps), hway team will contain the associated awayteam |
+| awayTeam | When story is about a sports event (Previews, Recaps), Away team will contain the associated away team |
+| game| Information about the game associated with the story |
 | editorNote | Non-publishable explanation to clients about story content (usually detailing updates) |
+| images[] | Collection of images associated with the story |
 | isTopStory | The use of this indicator means the story ranks among the day's major news items | 
 | hashTags | Hashtags associated with the story |                                       
 
