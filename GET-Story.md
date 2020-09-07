@@ -1,7 +1,11 @@
 Returns a collection of stories along with associated key data for League, Team, Game, and StoryType resources
 
 ### Resource URL
-`https://api.fieldlevelmedia.com/v1/story/{id}`
+| Url| Description |
+| :--- | :--- |
+| `https://api.fieldlevelmedia.com/v1/story/{leageId}` | Gets all stories by league id |
+| `https://api.fieldlevelmedia.com/v1/story?storyTypeIds={csv of ids}` | Gets all stories, across all leagues with the specific story type ids|
+
 
 <table>
  <tbody>
@@ -25,6 +29,8 @@ Returns a collection of stories along with associated key data for League, Team,
 | HTTP Status| Message | Description |
 | :--- |:--- | :--- |
 | 200 | OK| Successful request|
+| 400 | Bad Request| One or more story type ids are invalid |
+| 400 | Bad Request| Client is not configured for one or more story types |
 | 401 | Unauthorized | Authorization header is missing |
 | 401 | Unauthorized | Bearer Token is missing | 
 | 401 | Unauthorized | Invalid Bearer Token |
@@ -33,7 +39,7 @@ Returns a collection of stories along with associated key data for League, Team,
 | 503 | Service Unavailable | Back end resources are not available.  Try your request again later. | 
 
 
-### Example Request
+### Example Requests
 ```C#
 var client = new RestClient("https://api.fieldlevelmedia.com/v1/story/1");
 client.Timeout = -1;
@@ -43,6 +49,16 @@ request.AddHeader("Authorization", "Bearer eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2Q
 IRestResponse response = client.Execute(request);
 Console.WriteLine(response.Content);
 ```
+```C#
+var client = new RestClient("https://api.fieldlevelmedia.com/v1/Story/?storyTypeIds=417,418");
+client.Timeout = -1;
+var request = new RestRequest(Method.GET);
+request.AddHeader("Content-Type", "application/x-www-form-urlencoded");
+request.AddHeader("Authorization", "Bearer eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2Q0JDL.UhTNTEyIiwidHlwIjoiSldUIn0.QPoHYHhWJzI");
+IRestResponse response = client.Execute(request);
+Console.WriteLine(response.Content);
+```
+
 ### Example Response
 
 HTTPS 200 OK
