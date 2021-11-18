@@ -4,7 +4,9 @@ Returns a collection of stories along with associated key data for League, Team,
 | Url| Description |
 | :--- | :--- |
 | `https://api.fieldlevelmedia.com/v1/story/{leageId}` | Gets all stories by league id |
+| `https://api.fieldlevelmedia.com/v1/story/{leageId}?cutOffDate=2021-11-12 17:36:35.890Z` | Gets all stories by league id, filters result by the provided UTC date (stories must be newer than the date provided in order to be included) |
 | `https://api.fieldlevelmedia.com/v1/story?storyTypeIds={csv of ids}` | Gets all stories, across all leagues with the specific story type ids|
+| `https://api.fieldlevelmedia.com/v1/story?cutOffDate=2021-11-12 17:36:35.890Z&storyTypeIds={csv of ids}` | Gets all stories, across all leagues with the specific story type ids, filters result by the provided UTC date (stories must be newer than the date provided in order to be included)|
 
 
 <table>
